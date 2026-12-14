@@ -34,24 +34,24 @@ PIXEL VAULT is a Python-based management system designed for a physical gaming s
 
  File and Description 
 
-[ main.py ] - [Runs the interactive menu]
-[ product.py ] - [Manages products and inventory]
-[ customer.py ] -[Manages customers and VIP membership.] 
-[ shopping_cart.py ]- [Manages shopping cart items and quantities]
-[ order.py ]  - [Processes orders and stores transaction records] 
-[ pixelgaming_store.py ] - [Connects and manages the different system components] 
-[ data/products.csv ]- Stores product information. |
-[ data/customers.csv ] - Stores customer information. |
-[ data/order.csv ]- Stores order records. |
-[ README.md ] - Provides project documentation. |
+[ main.py ] - [Runs the interactive menu]...
+[ product.py ] - [Manages products and inventory]...
+[ customer.py ] -[Manages customers and VIP membership.]...
+[ shopping_cart.py ]- [Manages shopping cart items and quantities]...
+[ order.py ]  - [Processes orders and stores transaction records]....
+[ pixelgaming_store.py ] - [Connects and manages the different system components]...
+[ data/products.csv ]- [Stores product information]...
+[ data/customers.csv ] - [Stores customer information ]...
+[ data/order.csv ]- [Stores order records]....
+[ README.md ] - [Provides project documentation]....
 
 
 ### 5. Installation and Running Instructions
 
-step1 - Install Python 3.
-step2 - Download or clone the project repository.
-step3- Open the project folder in Visual Studio Code.
-step4 - Open the terminal.
+step1 - Install Python 3,
+step2 - Download or clone the project repository,
+step3- Open the project folder in Visual Studio Code,
+step4 - Open the terminal,
 step5- Run the following command = (python main.py)
 
 No additional third-party Python is needed 
